@@ -1,0 +1,14 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.env
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+out/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.claude/
+docker-compose.override.yml
+*.tsbuildinfo
